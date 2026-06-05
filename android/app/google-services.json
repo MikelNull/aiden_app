@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "623968709509",
+    "project_id": "aiden-app-cb56f",
+    "storage_bucket": "aiden-app-cb56f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:623968709509:android:3663e055cda1f424c5f2ec",
+        "android_client_info": {
+          "package_name": "com.example.aiden_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCHUCK70rA4LurCHyBcuyCPLLMwXgK0Eac"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
